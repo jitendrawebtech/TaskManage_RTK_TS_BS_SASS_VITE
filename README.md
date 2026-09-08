@@ -1,73 +1,202 @@
-# React + TypeScript + Vite
+# ✅ Task Manager — Task Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Task Manager** is a performant and scalable task management application built with **React.js, TypeScript, Redux Toolkit, Vite, and Sass**.
 
-Currently, two official plugins are available:
+The application focuses on efficient task state management, reusable React components, responsive UI development, and session-based persistence using `sessionStorage`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Demo:** https://task-manager1019.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* ➕ Create and manage tasks
+* ✏️ Update existing tasks
+* 🗑️ Delete tasks
+* 🔄 Manage task state using Redux Toolkit
+* 💾 Session-based persistence using `sessionStorage`
+* ⚡ Efficient state updates and rendering
+* 🧩 Reusable React components
+* 🎨 Sass-based styling
+* 📱 Responsive user interface
+* 🚀 Vite-powered development and build setup
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Technology          | Usage                                |
+| ------------------- | ------------------------------------ |
+| **React.js**        | Component-based UI development       |
+| **TypeScript**      | Type-safe application development    |
+| **Redux Toolkit**   | Centralized task state management    |
+| **Sass**            | Modular and maintainable styling     |
+| **Vite**            | Development server and build tooling |
+| **Session Storage** | Session-based task persistence       |
+| **Vercel**          | Deployment and hosting               |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## 🧠 State Management
+
+The application uses **Redux Toolkit** to manage task-related application state.
+
+Redux Toolkit provides a structured approach to:
+
+* Managing the task collection
+* Updating task state
+* Adding and removing tasks
+* Centralizing state logic
+* Simplifying Redux implementation
+
+`sessionStorage` is used to persist task data during the active browser session, allowing the application state to remain available when navigating or refreshing the page within that session.
+
+---
+
+## 🚀 Performance & Scalability
+
+The application is structured with performance and maintainability in mind.
+
+Key practices include:
+
+* Efficient Redux state updates
+* Reusable React components
+* Type-safe application logic
+* Separation of UI and state-management logic
+* Efficient rendering
+* Modular Sass styling
+* Scalable project structure
+
+---
+
+## 🔑 Key Concepts Demonstrated
+
+This project demonstrates practical usage of:
+
+* Functional React components
+* React Hooks
+* TypeScript
+* Redux Toolkit
+* Redux slices
+* Centralized state management
+* `sessionStorage`
+* Reusable component architecture
+* Controlled forms
+* Dynamic rendering
+* Sass
+* Responsive UI development
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── pages/
+├── store/
+│   ├── slices/
+│   └── store.ts
+├── hooks/
+├── utils/
+├── App.tsx
+└── main.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+> Project structure may evolve as the application grows.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📱 Responsive Design
+
+The application is designed to provide a consistent experience across:
+
+* 🖥️ Desktop
+* 💻 Tablet
+* 📱 Mobile devices
+
+Sass is used to create maintainable styles and responsive layouts throughout the application.
+
+---
+
+## ☁️ Deployment
+
+The application is deployed on **Vercel**.
+
+🌐 **Live Application:**
+https://task-manager1019.vercel.app/
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
 ```
+
+### 2. Navigate to the project
+
+```bash
+cd task-manager
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at the local development URL provided by Vite.
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+---
+
+## 🎯 Project Objective
+
+The primary objective of Task Manager was to build a practical task management application while applying modern React development and state-management practices.
+
+The project focuses on:
+
+* React.js and TypeScript
+* Redux Toolkit
+* Centralized state management
+* Session-based persistence
+* Reusable component architecture
+* Sass-based styling
+* Performance and scalability
+* Responsive UI development
+
+---
+
+## 👨‍💻 Developer
+
+**Jitendra Soni**
+Frontend / React.js Developer
+
+**Core Focus:** React.js • TypeScript • Redux Toolkit • Sass • State Management • Responsive UI
+
+---
+
+⭐ If you find this project useful, feel free to explore the code and give the repository a star.
